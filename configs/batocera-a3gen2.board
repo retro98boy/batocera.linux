@@ -30,6 +30,7 @@ BR2_LINUX_KERNEL_NEEDS_HOST_OPENSSL=y
 # Build the DTB from the kernel sources
 BR2_LINUX_KERNEL_DTS_SUPPORT=y
 BR2_LINUX_KERNEL_INTREE_DTS_NAME="amlogic/amlogic-t7-a311d2-khadas-vim4"
+BR2_LINUX_KERNEL_CUSTOM_DTS_DIR="$(BR2_EXTERNAL_BATOCERA_PATH)/board/batocera/amlogic/a3gen2/dts"
 
 # System
 BR2_PACKAGE_BATOCERA_KODI21=y
@@ -51,7 +52,7 @@ BR2_PACKAGE_HOST_MTOOLS=y
 BR2_PACKAGE_FIRMWARE_ARMBIAN=y
 # The fsoverlay links BCM4362A2.khadas,vim4.hcd to BCM4362A2-khadas-vim4.hcd so
 # the kernel prefers it over the generic BCM4362A2.hcd.
-BR2_PACKAGE_FIRMWARE_ARMBIAN_FILES="brcm/brcmfmac43752-sdio.bin brcm/brcmfmac43752-sdio.clm_blob brcm/brcmfmac43752-sdio.txt brcm/BCM4362A2-khadas-vim4.hcd"
+BR2_PACKAGE_FIRMWARE_ARMBIAN_FILES="brcm/brcmfmac43752-sdio.bin brcm/brcmfmac43752-sdio.clm_blob brcm/brcmfmac43752-sdio.txt brcm/BCM4362A2-khadas-vim4.hcd brcm/BCM4345C5.hcd brcm/brcmfmac43456-sdio.bin brcm/brcmfmac43456-sdio.txt brcm/brcmfmac43456-sdio.clm_blob"
 
 # Bootloader
 BR2_PACKAGE_UBOOT_AMLOGIC_S4T7=y

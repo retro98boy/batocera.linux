@@ -1,0 +1,7 @@
+images:
+  - name:   corelab-tvpro
+    family: a3gen2
+    hardwares:
+      - name:   TVPro
+        vendor: CoreLab
+        type:   sbc
