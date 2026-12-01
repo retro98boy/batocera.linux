@@ -1,0 +1,7 @@
+images:
+  - name:   aoc-65t33z
+    family: a3gen2
+    hardwares:
+      - name:   65T33Z
+        vendor: AOC
+        type:   sbc
